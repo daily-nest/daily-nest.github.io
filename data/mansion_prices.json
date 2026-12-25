@@ -1,0 +1,4705 @@
+{
+  "last_updated": "2026-Q3",
+  "data_source": "国土交通省 不動産情報ライブラリ",
+  "note": "中古マンション等の取引価格情報（万円単位）",
+  "periods": [
+    "2021-Q1",
+    "2021-Q2",
+    "2021-Q3",
+    "2021-Q4",
+    "2022-Q1",
+    "2022-Q2",
+    "2022-Q3",
+    "2022-Q4",
+    "2023-Q1",
+    "2023-Q2",
+    "2023-Q3",
+    "2023-Q4",
+    "2024-Q1",
+    "2024-Q2",
+    "2024-Q3",
+    "2024-Q4",
+    "2025-Q1",
+    "2025-Q2",
+    "2025-Q3",
+    "2025-Q4",
+    "2026-Q1",
+    "2026-Q2",
+    "2026-Q3"
+  ],
+  "prefectures": {
+    "東京都": {
+      "1LDK": {
+        "2021-Q1": {
+          "price": 4597,
+          "unit": null,
+          "count": 955
+        },
+        "2021-Q2": {
+          "price": 4306,
+          "unit": null,
+          "count": 1064
+        },
+        "2021-Q3": {
+          "price": 4740,
+          "unit": null,
+          "count": 970
+        },
+        "2021-Q4": {
+          "price": 4557,
+          "unit": null,
+          "count": 1038
+        },
+        "2022-Q1": {
+          "price": 4785,
+          "unit": null,
+          "count": 1035
+        },
+        "2022-Q2": {
+          "price": 4751,
+          "unit": null,
+          "count": 992
+        },
+        "2022-Q3": {
+          "price": 5051,
+          "unit": null,
+          "count": 983
+        },
+        "2022-Q4": {
+          "price": 4985,
+          "unit": null,
+          "count": 1045
+        },
+        "2023-Q1": {
+          "price": 5040,
+          "unit": null,
+          "count": 1008
+        },
+        "2023-Q2": {
+          "price": 5095,
+          "unit": null,
+          "count": 987
+        },
+        "2023-Q3": {
+          "price": 5042,
+          "unit": null,
+          "count": 1049
+        },
+        "2023-Q4": {
+          "price": 5344,
+          "unit": null,
+          "count": 1075
+        },
+        "2024-Q1": {
+          "price": 5404,
+          "unit": null,
+          "count": 1123
+        },
+        "2024-Q2": {
+          "price": 5461,
+          "unit": null,
+          "count": 1129
+        },
+        "2024-Q3": {
+          "price": 5414,
+          "unit": null,
+          "count": 1015
+        },
+        "2024-Q4": {
+          "price": 6138,
+          "unit": null,
+          "count": 1090
+        },
+        "2025-Q1": {
+          "price": 5813,
+          "unit": null,
+          "count": 1237
+        },
+        "2025-Q2": {
+          "price": 6228,
+          "unit": null,
+          "count": 1323
+        },
+        "2025-Q3": {
+          "price": 6204,
+          "unit": null,
+          "count": 1371
+        },
+        "2025-Q4": {
+          "price": 6374,
+          "unit": null,
+          "count": 1255
+        },
+        "2026-Q1": {
+          "price": 6349,
+          "unit": null,
+          "count": 942
+        }
+      },
+      "3LDK": {
+        "2021-Q1": {
+          "price": 5231,
+          "unit": null,
+          "count": 2548
+        },
+        "2021-Q2": {
+          "price": 5471,
+          "unit": null,
+          "count": 2783
+        },
+        "2021-Q3": {
+          "price": 5497,
+          "unit": null,
+          "count": 2486
+        },
+        "2021-Q4": {
+          "price": 5489,
+          "unit": null,
+          "count": 2740
+        },
+        "2022-Q1": {
+          "price": 5863,
+          "unit": null,
+          "count": 2589
+        },
+        "2022-Q2": {
+          "price": 5872,
+          "unit": null,
+          "count": 2490
+        },
+        "2022-Q3": {
+          "price": 6075,
+          "unit": null,
+          "count": 2292
+        },
+        "2022-Q4": {
+          "price": 6278,
+          "unit": null,
+          "count": 2358
+        },
+        "2023-Q1": {
+          "price": 6108,
+          "unit": null,
+          "count": 2516
+        },
+        "2023-Q2": {
+          "price": 6312,
+          "unit": null,
+          "count": 2496
+        },
+        "2023-Q3": {
+          "price": 6498,
+          "unit": null,
+          "count": 2571
+        },
+        "2023-Q4": {
+          "price": 6770,
+          "unit": null,
+          "count": 2486
+        },
+        "2024-Q1": {
+          "price": 6892,
+          "unit": null,
+          "count": 2807
+        },
+        "2024-Q2": {
+          "price": 7169,
+          "unit": null,
+          "count": 2632
+        },
+        "2024-Q3": {
+          "price": 7212,
+          "unit": null,
+          "count": 2438
+        },
+        "2024-Q4": {
+          "price": 7292,
+          "unit": null,
+          "count": 2530
+        },
+        "2025-Q1": {
+          "price": 7677,
+          "unit": null,
+          "count": 3080
+        },
+        "2025-Q2": {
+          "price": 8511,
+          "unit": null,
+          "count": 2977
+        },
+        "2025-Q3": {
+          "price": 8112,
+          "unit": null,
+          "count": 2936
+        },
+        "2025-Q4": {
+          "price": 8306,
+          "unit": null,
+          "count": 2859
+        },
+        "2026-Q1": {
+          "price": 8785,
+          "unit": null,
+          "count": 2439
+        }
+      },
+      "2LDK": {
+        "2021-Q1": {
+          "price": 5835,
+          "unit": null,
+          "count": 1829
+        },
+        "2021-Q2": {
+          "price": 6104,
+          "unit": null,
+          "count": 2024
+        },
+        "2021-Q3": {
+          "price": 6086,
+          "unit": null,
+          "count": 1737
+        },
+        "2021-Q4": {
+          "price": 6182,
+          "unit": null,
+          "count": 1930
+        },
+        "2022-Q1": {
+          "price": 6283,
+          "unit": null,
+          "count": 1882
+        },
+        "2022-Q2": {
+          "price": 6493,
+          "unit": null,
+          "count": 1881
+        },
+        "2022-Q3": {
+          "price": 6479,
+          "unit": null,
+          "count": 1806
+        },
+        "2022-Q4": {
+          "price": 6625,
+          "unit": null,
+          "count": 1874
+        },
+        "2023-Q1": {
+          "price": 6707,
+          "unit": null,
+          "count": 1816
+        },
+        "2023-Q2": {
+          "price": 7148,
+          "unit": null,
+          "count": 1902
+        },
+        "2023-Q3": {
+          "price": 7066,
+          "unit": null,
+          "count": 1866
+        },
+        "2023-Q4": {
+          "price": 7111,
+          "unit": null,
+          "count": 1974
+        },
+        "2024-Q1": {
+          "price": 7715,
+          "unit": null,
+          "count": 2043
+        },
+        "2024-Q2": {
+          "price": 7624,
+          "unit": null,
+          "count": 2048
+        },
+        "2024-Q3": {
+          "price": 7599,
+          "unit": null,
+          "count": 1767
+        },
+        "2024-Q4": {
+          "price": 8117,
+          "unit": null,
+          "count": 1845
+        },
+        "2025-Q1": {
+          "price": 8528,
+          "unit": null,
+          "count": 2319
+        },
+        "2025-Q2": {
+          "price": 8936,
+          "unit": null,
+          "count": 2240
+        },
+        "2025-Q3": {
+          "price": 9204,
+          "unit": null,
+          "count": 2191
+        },
+        "2025-Q4": {
+          "price": 9166,
+          "unit": null,
+          "count": 2131
+        },
+        "2026-Q1": {
+          "price": 9653,
+          "unit": null,
+          "count": 1707
+        }
+      },
+      "1K": {
+        "2021-Q1": {
+          "price": 2101,
+          "unit": null,
+          "count": 1632
+        },
+        "2021-Q2": {
+          "price": 2155,
+          "unit": null,
+          "count": 1679
+        },
+        "2021-Q3": {
+          "price": 2152,
+          "unit": null,
+          "count": 1648
+        },
+        "2021-Q4": {
+          "price": 2150,
+          "unit": null,
+          "count": 1784
+        },
+        "2022-Q1": {
+          "price": 2162,
+          "unit": null,
+          "count": 1649
+        },
+        "2022-Q2": {
+          "price": 2198,
+          "unit": null,
+          "count": 1642
+        },
+        "2022-Q3": {
+          "price": 2199,
+          "unit": null,
+          "count": 1713
+        },
+        "2022-Q4": {
+          "price": 2238,
+          "unit": null,
+          "count": 1696
+        },
+        "2023-Q1": {
+          "price": 2206,
+          "unit": null,
+          "count": 1586
+        },
+        "2023-Q2": {
+          "price": 2267,
+          "unit": null,
+          "count": 1576
+        },
+        "2023-Q3": {
+          "price": 2261,
+          "unit": null,
+          "count": 1621
+        },
+        "2023-Q4": {
+          "price": 2314,
+          "unit": null,
+          "count": 1583
+        },
+        "2024-Q1": {
+          "price": 2403,
+          "unit": null,
+          "count": 1529
+        },
+        "2024-Q2": {
+          "price": 2407,
+          "unit": null,
+          "count": 1635
+        },
+        "2024-Q3": {
+          "price": 2494,
+          "unit": null,
+          "count": 1540
+        },
+        "2024-Q4": {
+          "price": 2426,
+          "unit": null,
+          "count": 1573
+        },
+        "2025-Q1": {
+          "price": 2491,
+          "unit": null,
+          "count": 1636
+        },
+        "2025-Q2": {
+          "price": 2508,
+          "unit": null,
+          "count": 1656
+        },
+        "2025-Q3": {
+          "price": 2554,
+          "unit": null,
+          "count": 1830
+        },
+        "2025-Q4": {
+          "price": 2654,
+          "unit": null,
+          "count": 1625
+        },
+        "2026-Q1": {
+          "price": 2626,
+          "unit": null,
+          "count": 972
+        }
+      },
+      "1DK": {
+        "2021-Q1": {
+          "price": 2749,
+          "unit": null,
+          "count": 291
+        },
+        "2021-Q2": {
+          "price": 2676,
+          "unit": null,
+          "count": 296
+        },
+        "2021-Q3": {
+          "price": 2769,
+          "unit": null,
+          "count": 296
+        },
+        "2021-Q4": {
+          "price": 2847,
+          "unit": null,
+          "count": 316
+        },
+        "2022-Q1": {
+          "price": 2777,
+          "unit": null,
+          "count": 329
+        },
+        "2022-Q2": {
+          "price": 2880,
+          "unit": null,
+          "count": 340
+        },
+        "2022-Q3": {
+          "price": 2726,
+          "unit": null,
+          "count": 341
+        },
+        "2022-Q4": {
+          "price": 2855,
+          "unit": null,
+          "count": 308
+        },
+        "2023-Q1": {
+          "price": 2775,
+          "unit": null,
+          "count": 280
+        },
+        "2023-Q2": {
+          "price": 2926,
+          "unit": null,
+          "count": 293
+        },
+        "2023-Q3": {
+          "price": 2916,
+          "unit": null,
+          "count": 351
+        },
+        "2023-Q4": {
+          "price": 2935,
+          "unit": null,
+          "count": 341
+        },
+        "2024-Q1": {
+          "price": 3045,
+          "unit": null,
+          "count": 313
+        },
+        "2024-Q2": {
+          "price": 3123,
+          "unit": null,
+          "count": 328
+        },
+        "2024-Q3": {
+          "price": 3154,
+          "unit": null,
+          "count": 311
+        },
+        "2024-Q4": {
+          "price": 3210,
+          "unit": null,
+          "count": 338
+        },
+        "2025-Q1": {
+          "price": 3297,
+          "unit": null,
+          "count": 367
+        },
+        "2025-Q2": {
+          "price": 3264,
+          "unit": null,
+          "count": 334
+        },
+        "2025-Q3": {
+          "price": 3444,
+          "unit": null,
+          "count": 400
+        },
+        "2025-Q4": {
+          "price": 3504,
+          "unit": null,
+          "count": 339
+        },
+        "2026-Q1": {
+          "price": 3611,
+          "unit": null,
+          "count": 236
+        }
+      },
+      "3DK": {
+        "2021-Q1": {
+          "price": 2076,
+          "unit": null,
+          "count": 121
+        },
+        "2021-Q2": {
+          "price": 2057,
+          "unit": null,
+          "count": 118
+        },
+        "2021-Q3": {
+          "price": 2148,
+          "unit": null,
+          "count": 130
+        },
+        "2021-Q4": {
+          "price": 2371,
+          "unit": null,
+          "count": 142
+        },
+        "2022-Q1": {
+          "price": 2166,
+          "unit": null,
+          "count": 120
+        },
+        "2022-Q2": {
+          "price": 2094,
+          "unit": null,
+          "count": 121
+        },
+        "2022-Q3": {
+          "price": 2179,
+          "unit": null,
+          "count": 109
+        },
+        "2022-Q4": {
+          "price": 2042,
+          "unit": null,
+          "count": 108
+        },
+        "2023-Q1": {
+          "price": 2188,
+          "unit": null,
+          "count": 107
+        },
+        "2023-Q2": {
+          "price": 2205,
+          "unit": null,
+          "count": 104
+        },
+        "2023-Q3": {
+          "price": 2195,
+          "unit": null,
+          "count": 114
+        },
+        "2023-Q4": {
+          "price": 2237,
+          "unit": null,
+          "count": 120
+        },
+        "2024-Q1": {
+          "price": 2159,
+          "unit": null,
+          "count": 120
+        },
+        "2024-Q2": {
+          "price": 2224,
+          "unit": null,
+          "count": 125
+        },
+        "2024-Q3": {
+          "price": 2281,
+          "unit": null,
+          "count": 118
+        },
+        "2024-Q4": {
+          "price": 2432,
+          "unit": null,
+          "count": 140
+        },
+        "2025-Q1": {
+          "price": 2689,
+          "unit": null,
+          "count": 194
+        },
+        "2025-Q2": {
+          "price": 2672,
+          "unit": null,
+          "count": 188
+        },
+        "2025-Q3": {
+          "price": 2630,
+          "unit": null,
+          "count": 165
+        },
+        "2025-Q4": {
+          "price": 2692,
+          "unit": null,
+          "count": 180
+        },
+        "2026-Q1": {
+          "price": 2998,
+          "unit": null,
+          "count": 139
+        }
+      },
+      "4LDK以上": {
+        "2021-Q1": {
+          "price": 5406,
+          "unit": null,
+          "count": 246
+        },
+        "2021-Q2": {
+          "price": 5142,
+          "unit": null,
+          "count": 333
+        },
+        "2021-Q3": {
+          "price": 5279,
+          "unit": null,
+          "count": 278
+        },
+        "2021-Q4": {
+          "price": 5291,
+          "unit": null,
+          "count": 282
+        },
+        "2022-Q1": {
+          "price": 5009,
+          "unit": null,
+          "count": 277
+        },
+        "2022-Q2": {
+          "price": 5782,
+          "unit": null,
+          "count": 243
+        },
+        "2022-Q3": {
+          "price": 5739,
+          "unit": null,
+          "count": 268
+        },
+        "2022-Q4": {
+          "price": 6026,
+          "unit": null,
+          "count": 250
+        },
+        "2023-Q1": {
+          "price": 5262,
+          "unit": null,
+          "count": 266
+        },
+        "2023-Q2": {
+          "price": 5817,
+          "unit": null,
+          "count": 220
+        },
+        "2023-Q3": {
+          "price": 6023,
+          "unit": null,
+          "count": 256
+        },
+        "2023-Q4": {
+          "price": 6287,
+          "unit": null,
+          "count": 253
+        },
+        "2024-Q1": {
+          "price": 6890,
+          "unit": null,
+          "count": 272
+        },
+        "2024-Q2": {
+          "price": 5772,
+          "unit": null,
+          "count": 292
+        },
+        "2024-Q3": {
+          "price": 6697,
+          "unit": null,
+          "count": 262
+        },
+        "2024-Q4": {
+          "price": 6607,
+          "unit": null,
+          "count": 276
+        },
+        "2025-Q1": {
+          "price": 7029,
+          "unit": null,
+          "count": 315
+        },
+        "2025-Q2": {
+          "price": 6842,
+          "unit": null,
+          "count": 268
+        },
+        "2025-Q3": {
+          "price": 7404,
+          "unit": null,
+          "count": 298
+        },
+        "2025-Q4": {
+          "price": 7943,
+          "unit": null,
+          "count": 279
+        },
+        "2026-Q1": {
+          "price": 7850,
+          "unit": null,
+          "count": 271
+        }
+      },
+      "2DK": {
+        "2021-Q1": {
+          "price": 2727,
+          "unit": null,
+          "count": 238
+        },
+        "2021-Q2": {
+          "price": 2951,
+          "unit": null,
+          "count": 288
+        },
+        "2021-Q3": {
+          "price": 2945,
+          "unit": null,
+          "count": 255
+        },
+        "2021-Q4": {
+          "price": 2923,
+          "unit": null,
+          "count": 252
+        },
+        "2022-Q1": {
+          "price": 3107,
+          "unit": null,
+          "count": 254
+        },
+        "2022-Q2": {
+          "price": 3445,
+          "unit": null,
+          "count": 253
+        },
+        "2022-Q3": {
+          "price": 3133,
+          "unit": null,
+          "count": 252
+        },
+        "2022-Q4": {
+          "price": 3109,
+          "unit": null,
+          "count": 244
+        },
+        "2023-Q1": {
+          "price": 3141,
+          "unit": null,
+          "count": 239
+        },
+        "2023-Q2": {
+          "price": 4588,
+          "unit": null,
+          "count": 270
+        },
+        "2023-Q3": {
+          "price": 2996,
+          "unit": null,
+          "count": 250
+        },
+        "2023-Q4": {
+          "price": 2984,
+          "unit": null,
+          "count": 269
+        },
+        "2024-Q1": {
+          "price": 3405,
+          "unit": null,
+          "count": 257
+        },
+        "2024-Q2": {
+          "price": 3190,
+          "unit": null,
+          "count": 261
+        },
+        "2024-Q3": {
+          "price": 3568,
+          "unit": null,
+          "count": 256
+        },
+        "2024-Q4": {
+          "price": 3275,
+          "unit": null,
+          "count": 286
+        },
+        "2025-Q1": {
+          "price": 3395,
+          "unit": null,
+          "count": 351
+        },
+        "2025-Q2": {
+          "price": 3610,
+          "unit": null,
+          "count": 361
+        },
+        "2025-Q3": {
+          "price": 3308,
+          "unit": null,
+          "count": 321
+        },
+        "2025-Q4": {
+          "price": 3442,
+          "unit": null,
+          "count": 303
+        },
+        "2026-Q1": {
+          "price": 3332,
+          "unit": null,
+          "count": 244
+        }
+      },
+      "2K": {
+        "2021-Q1": {
+          "price": 1819,
+          "unit": null,
+          "count": 33
+        },
+        "2021-Q2": {
+          "price": 1902,
+          "unit": null,
+          "count": 35
+        },
+        "2021-Q3": {
+          "price": 1960,
+          "unit": null,
+          "count": 41
+        },
+        "2021-Q4": {
+          "price": 1718,
+          "unit": null,
+          "count": 44
+        },
+        "2022-Q1": {
+          "price": 2169,
+          "unit": null,
+          "count": 42
+        },
+        "2022-Q2": {
+          "price": 2032,
+          "unit": null,
+          "count": 42
+        },
+        "2022-Q3": {
+          "price": 1661,
+          "unit": null,
+          "count": 46
+        },
+        "2022-Q4": {
+          "price": 2016,
+          "unit": null,
+          "count": 44
+        },
+        "2023-Q1": {
+          "price": 2050,
+          "unit": null,
+          "count": 53
+        },
+        "2023-Q2": {
+          "price": 2053,
+          "unit": null,
+          "count": 33
+        },
+        "2023-Q3": {
+          "price": 2482,
+          "unit": null,
+          "count": 32
+        },
+        "2023-Q4": {
+          "price": 1906,
+          "unit": null,
+          "count": 48
+        },
+        "2024-Q1": {
+          "price": 2140,
+          "unit": null,
+          "count": 38
+        },
+        "2024-Q2": {
+          "price": 2364,
+          "unit": null,
+          "count": 57
+        },
+        "2024-Q3": {
+          "price": 2440,
+          "unit": null,
+          "count": 41
+        },
+        "2024-Q4": {
+          "price": 2178,
+          "unit": null,
+          "count": 40
+        },
+        "2025-Q1": {
+          "price": 2151,
+          "unit": null,
+          "count": 76
+        },
+        "2025-Q2": {
+          "price": 2561,
+          "unit": null,
+          "count": 60
+        },
+        "2025-Q3": {
+          "price": 2570,
+          "unit": null,
+          "count": 54
+        },
+        "2025-Q4": {
+          "price": 2355,
+          "unit": null,
+          "count": 60
+        },
+        "2026-Q1": {
+          "price": 2200,
+          "unit": null,
+          "count": 49
+        }
+      }
+    },
+    "神奈川県": {
+      "3LDK": {
+        "2021-Q1": {
+          "price": 3376,
+          "unit": null,
+          "count": 1928
+        },
+        "2021-Q2": {
+          "price": 3340,
+          "unit": null,
+          "count": 2097
+        },
+        "2021-Q3": {
+          "price": 3525,
+          "unit": null,
+          "count": 1921
+        },
+        "2021-Q4": {
+          "price": 3548,
+          "unit": null,
+          "count": 2024
+        },
+        "2022-Q1": {
+          "price": 3688,
+          "unit": null,
+          "count": 1813
+        },
+        "2022-Q2": {
+          "price": 3818,
+          "unit": null,
+          "count": 1722
+        },
+        "2022-Q3": {
+          "price": 3782,
+          "unit": null,
+          "count": 1684
+        },
+        "2022-Q4": {
+          "price": 3848,
+          "unit": null,
+          "count": 1714
+        },
+        "2023-Q1": {
+          "price": 4004,
+          "unit": null,
+          "count": 1847
+        },
+        "2023-Q2": {
+          "price": 4003,
+          "unit": null,
+          "count": 1779
+        },
+        "2023-Q3": {
+          "price": 3947,
+          "unit": null,
+          "count": 1773
+        },
+        "2023-Q4": {
+          "price": 4199,
+          "unit": null,
+          "count": 1748
+        },
+        "2024-Q1": {
+          "price": 4252,
+          "unit": null,
+          "count": 1785
+        },
+        "2024-Q2": {
+          "price": 4124,
+          "unit": null,
+          "count": 1700
+        },
+        "2024-Q3": {
+          "price": 4165,
+          "unit": null,
+          "count": 1744
+        },
+        "2024-Q4": {
+          "price": 4178,
+          "unit": null,
+          "count": 1800
+        },
+        "2025-Q1": {
+          "price": 4128,
+          "unit": null,
+          "count": 2176
+        },
+        "2025-Q2": {
+          "price": 4238,
+          "unit": null,
+          "count": 2009
+        },
+        "2025-Q3": {
+          "price": 4290,
+          "unit": null,
+          "count": 2011
+        },
+        "2025-Q4": {
+          "price": 4324,
+          "unit": null,
+          "count": 2212
+        },
+        "2026-Q1": {
+          "price": 4393,
+          "unit": null,
+          "count": 1862
+        }
+      },
+      "4LDK以上": {
+        "2021-Q1": {
+          "price": 3675,
+          "unit": null,
+          "count": 262
+        },
+        "2021-Q2": {
+          "price": 3663,
+          "unit": null,
+          "count": 355
+        },
+        "2021-Q3": {
+          "price": 3693,
+          "unit": null,
+          "count": 295
+        },
+        "2021-Q4": {
+          "price": 3819,
+          "unit": null,
+          "count": 316
+        },
+        "2022-Q1": {
+          "price": 4046,
+          "unit": null,
+          "count": 275
+        },
+        "2022-Q2": {
+          "price": 3914,
+          "unit": null,
+          "count": 262
+        },
+        "2022-Q3": {
+          "price": 4007,
+          "unit": null,
+          "count": 252
+        },
+        "2022-Q4": {
+          "price": 3994,
+          "unit": null,
+          "count": 256
+        },
+        "2023-Q1": {
+          "price": 4177,
+          "unit": null,
+          "count": 255
+        },
+        "2023-Q2": {
+          "price": 3889,
+          "unit": null,
+          "count": 265
+        },
+        "2023-Q3": {
+          "price": 4238,
+          "unit": null,
+          "count": 264
+        },
+        "2023-Q4": {
+          "price": 4418,
+          "unit": null,
+          "count": 237
+        },
+        "2024-Q1": {
+          "price": 4577,
+          "unit": null,
+          "count": 287
+        },
+        "2024-Q2": {
+          "price": 4740,
+          "unit": null,
+          "count": 258
+        },
+        "2024-Q3": {
+          "price": 4381,
+          "unit": null,
+          "count": 247
+        },
+        "2024-Q4": {
+          "price": 4511,
+          "unit": null,
+          "count": 268
+        },
+        "2025-Q1": {
+          "price": 4274,
+          "unit": null,
+          "count": 290
+        },
+        "2025-Q2": {
+          "price": 4071,
+          "unit": null,
+          "count": 336
+        },
+        "2025-Q3": {
+          "price": 4432,
+          "unit": null,
+          "count": 312
+        },
+        "2025-Q4": {
+          "price": 4457,
+          "unit": null,
+          "count": 322
+        },
+        "2026-Q1": {
+          "price": 4470,
+          "unit": null,
+          "count": 247
+        }
+      },
+      "1K": {
+        "2021-Q1": {
+          "price": 1440,
+          "unit": null,
+          "count": 354
+        },
+        "2021-Q2": {
+          "price": 1325,
+          "unit": null,
+          "count": 384
+        },
+        "2021-Q3": {
+          "price": 1375,
+          "unit": null,
+          "count": 375
+        },
+        "2021-Q4": {
+          "price": 1448,
+          "unit": null,
+          "count": 376
+        },
+        "2022-Q1": {
+          "price": 1474,
+          "unit": null,
+          "count": 363
+        },
+        "2022-Q2": {
+          "price": 1466,
+          "unit": null,
+          "count": 408
+        },
+        "2022-Q3": {
+          "price": 1476,
+          "unit": null,
+          "count": 423
+        },
+        "2022-Q4": {
+          "price": 1532,
+          "unit": null,
+          "count": 399
+        },
+        "2023-Q1": {
+          "price": 1453,
+          "unit": null,
+          "count": 354
+        },
+        "2023-Q2": {
+          "price": 1486,
+          "unit": null,
+          "count": 381
+        },
+        "2023-Q3": {
+          "price": 1490,
+          "unit": null,
+          "count": 404
+        },
+        "2023-Q4": {
+          "price": 1622,
+          "unit": null,
+          "count": 395
+        },
+        "2024-Q1": {
+          "price": 1694,
+          "unit": null,
+          "count": 401
+        },
+        "2024-Q2": {
+          "price": 1746,
+          "unit": null,
+          "count": 405
+        },
+        "2024-Q3": {
+          "price": 1726,
+          "unit": null,
+          "count": 410
+        },
+        "2024-Q4": {
+          "price": 1661,
+          "unit": null,
+          "count": 431
+        },
+        "2025-Q1": {
+          "price": 1755,
+          "unit": null,
+          "count": 438
+        },
+        "2025-Q2": {
+          "price": 1795,
+          "unit": null,
+          "count": 386
+        },
+        "2025-Q3": {
+          "price": 1888,
+          "unit": null,
+          "count": 418
+        },
+        "2025-Q4": {
+          "price": 1830,
+          "unit": null,
+          "count": 465
+        },
+        "2026-Q1": {
+          "price": 1845,
+          "unit": null,
+          "count": 259
+        }
+      },
+      "2LDK": {
+        "2021-Q1": {
+          "price": 3035,
+          "unit": null,
+          "count": 683
+        },
+        "2021-Q2": {
+          "price": 3000,
+          "unit": null,
+          "count": 782
+        },
+        "2021-Q3": {
+          "price": 3184,
+          "unit": null,
+          "count": 659
+        },
+        "2021-Q4": {
+          "price": 3228,
+          "unit": null,
+          "count": 750
+        },
+        "2022-Q1": {
+          "price": 3360,
+          "unit": null,
+          "count": 710
+        },
+        "2022-Q2": {
+          "price": 3355,
+          "unit": null,
+          "count": 744
+        },
+        "2022-Q3": {
+          "price": 3360,
+          "unit": null,
+          "count": 625
+        },
+        "2022-Q4": {
+          "price": 3483,
+          "unit": null,
+          "count": 692
+        },
+        "2023-Q1": {
+          "price": 3459,
+          "unit": null,
+          "count": 676
+        },
+        "2023-Q2": {
+          "price": 3632,
+          "unit": null,
+          "count": 677
+        },
+        "2023-Q3": {
+          "price": 3676,
+          "unit": null,
+          "count": 699
+        },
+        "2023-Q4": {
+          "price": 3665,
+          "unit": null,
+          "count": 672
+        },
+        "2024-Q1": {
+          "price": 3969,
+          "unit": null,
+          "count": 742
+        },
+        "2024-Q2": {
+          "price": 3946,
+          "unit": null,
+          "count": 730
+        },
+        "2024-Q3": {
+          "price": 3702,
+          "unit": null,
+          "count": 693
+        },
+        "2024-Q4": {
+          "price": 3904,
+          "unit": null,
+          "count": 700
+        },
+        "2025-Q1": {
+          "price": 3962,
+          "unit": null,
+          "count": 845
+        },
+        "2025-Q2": {
+          "price": 3868,
+          "unit": null,
+          "count": 810
+        },
+        "2025-Q3": {
+          "price": 4067,
+          "unit": null,
+          "count": 887
+        },
+        "2025-Q4": {
+          "price": 4084,
+          "unit": null,
+          "count": 862
+        },
+        "2026-Q1": {
+          "price": 4319,
+          "unit": null,
+          "count": 749
+        }
+      },
+      "1LDK": {
+        "2021-Q1": {
+          "price": 2932,
+          "unit": null,
+          "count": 142
+        },
+        "2021-Q2": {
+          "price": 2684,
+          "unit": null,
+          "count": 159
+        },
+        "2021-Q3": {
+          "price": 2964,
+          "unit": null,
+          "count": 165
+        },
+        "2021-Q4": {
+          "price": 2770,
+          "unit": null,
+          "count": 207
+        },
+        "2022-Q1": {
+          "price": 2891,
+          "unit": null,
+          "count": 178
+        },
+        "2022-Q2": {
+          "price": 3084,
+          "unit": null,
+          "count": 191
+        },
+        "2022-Q3": {
+          "price": 2969,
+          "unit": null,
+          "count": 154
+        },
+        "2022-Q4": {
+          "price": 2955,
+          "unit": null,
+          "count": 176
+        },
+        "2023-Q1": {
+          "price": 3216,
+          "unit": null,
+          "count": 182
+        },
+        "2023-Q2": {
+          "price": 3072,
+          "unit": null,
+          "count": 183
+        },
+        "2023-Q3": {
+          "price": 3464,
+          "unit": null,
+          "count": 177
+        },
+        "2023-Q4": {
+          "price": 3307,
+          "unit": null,
+          "count": 177
+        },
+        "2024-Q1": {
+          "price": 3413,
+          "unit": null,
+          "count": 213
+        },
+        "2024-Q2": {
+          "price": 3641,
+          "unit": null,
+          "count": 211
+        },
+        "2024-Q3": {
+          "price": 3183,
+          "unit": null,
+          "count": 214
+        },
+        "2024-Q4": {
+          "price": 3411,
+          "unit": null,
+          "count": 192
+        },
+        "2025-Q1": {
+          "price": 3381,
+          "unit": null,
+          "count": 238
+        },
+        "2025-Q2": {
+          "price": 3565,
+          "unit": null,
+          "count": 237
+        },
+        "2025-Q3": {
+          "price": 3315,
+          "unit": null,
+          "count": 235
+        },
+        "2025-Q4": {
+          "price": 3555,
+          "unit": null,
+          "count": 254
+        },
+        "2026-Q1": {
+          "price": 3816,
+          "unit": null,
+          "count": 196
+        }
+      },
+      "2K": {
+        "2021-Q1": {
+          "price": 1024,
+          "unit": null,
+          "count": 11
+        },
+        "2021-Q2": {
+          "price": 1100,
+          "unit": null,
+          "count": 9
+        },
+        "2021-Q3": {
+          "price": 1255,
+          "unit": null,
+          "count": 11
+        },
+        "2021-Q4": {
+          "price": 985,
+          "unit": null,
+          "count": 15
+        },
+        "2022-Q1": {
+          "price": 1132,
+          "unit": null,
+          "count": 12
+        },
+        "2022-Q2": {
+          "price": 1278,
+          "unit": null,
+          "count": 10
+        },
+        "2022-Q3": {
+          "price": 911,
+          "unit": null,
+          "count": 22
+        },
+        "2022-Q4": {
+          "price": 1063,
+          "unit": null,
+          "count": 10
+        },
+        "2023-Q1": {
+          "price": 945,
+          "unit": null,
+          "count": 14
+        },
+        "2023-Q2": {
+          "price": 1050,
+          "unit": null,
+          "count": 14
+        },
+        "2023-Q3": {
+          "price": 874,
+          "unit": null,
+          "count": 8
+        },
+        "2023-Q4": {
+          "price": 1050,
+          "unit": null,
+          "count": 13
+        },
+        "2024-Q1": {
+          "price": 1314,
+          "unit": null,
+          "count": 14
+        },
+        "2024-Q2": {
+          "price": 1218,
+          "unit": null,
+          "count": 6
+        },
+        "2024-Q3": {
+          "price": 1531,
+          "unit": null,
+          "count": 10
+        },
+        "2024-Q4": {
+          "price": 910,
+          "unit": null,
+          "count": 10
+        },
+        "2025-Q1": {
+          "price": 1412,
+          "unit": null,
+          "count": 16
+        },
+        "2025-Q2": {
+          "price": 1351,
+          "unit": null,
+          "count": 14
+        },
+        "2025-Q3": {
+          "price": 1669,
+          "unit": null,
+          "count": 8
+        },
+        "2025-Q4": {
+          "price": 1478,
+          "unit": null,
+          "count": 8
+        },
+        "2026-Q1": {
+          "price": 1389,
+          "unit": null,
+          "count": 12
+        }
+      },
+      "2DK": {
+        "2021-Q1": {
+          "price": 1686,
+          "unit": null,
+          "count": 82
+        },
+        "2021-Q2": {
+          "price": 1726,
+          "unit": null,
+          "count": 108
+        },
+        "2021-Q3": {
+          "price": 1728,
+          "unit": null,
+          "count": 89
+        },
+        "2021-Q4": {
+          "price": 1633,
+          "unit": null,
+          "count": 93
+        },
+        "2022-Q1": {
+          "price": 1638,
+          "unit": null,
+          "count": 78
+        },
+        "2022-Q2": {
+          "price": 1476,
+          "unit": null,
+          "count": 83
+        },
+        "2022-Q3": {
+          "price": 1770,
+          "unit": null,
+          "count": 77
+        },
+        "2022-Q4": {
+          "price": 1460,
+          "unit": null,
+          "count": 95
+        },
+        "2023-Q1": {
+          "price": 1997,
+          "unit": null,
+          "count": 90
+        },
+        "2023-Q2": {
+          "price": 1734,
+          "unit": null,
+          "count": 79
+        },
+        "2023-Q3": {
+          "price": 2149,
+          "unit": null,
+          "count": 76
+        },
+        "2023-Q4": {
+          "price": 1709,
+          "unit": null,
+          "count": 72
+        },
+        "2024-Q1": {
+          "price": 2201,
+          "unit": null,
+          "count": 90
+        },
+        "2024-Q2": {
+          "price": 1863,
+          "unit": null,
+          "count": 85
+        },
+        "2024-Q3": {
+          "price": 1728,
+          "unit": null,
+          "count": 64
+        },
+        "2024-Q4": {
+          "price": 1575,
+          "unit": null,
+          "count": 99
+        },
+        "2025-Q1": {
+          "price": 1731,
+          "unit": null,
+          "count": 109
+        },
+        "2025-Q2": {
+          "price": 1647,
+          "unit": null,
+          "count": 103
+        },
+        "2025-Q3": {
+          "price": 1674,
+          "unit": null,
+          "count": 93
+        },
+        "2025-Q4": {
+          "price": 1837,
+          "unit": null,
+          "count": 109
+        },
+        "2026-Q1": {
+          "price": 1563,
+          "unit": null,
+          "count": 80
+        }
+      },
+      "3DK": {
+        "2021-Q1": {
+          "price": 1113,
+          "unit": null,
+          "count": 98
+        },
+        "2021-Q2": {
+          "price": 1030,
+          "unit": null,
+          "count": 112
+        },
+        "2021-Q3": {
+          "price": 1195,
+          "unit": null,
+          "count": 110
+        },
+        "2021-Q4": {
+          "price": 1220,
+          "unit": null,
+          "count": 100
+        },
+        "2022-Q1": {
+          "price": 1318,
+          "unit": null,
+          "count": 132
+        },
+        "2022-Q2": {
+          "price": 1266,
+          "unit": null,
+          "count": 108
+        },
+        "2022-Q3": {
+          "price": 1276,
+          "unit": null,
+          "count": 82
+        },
+        "2022-Q4": {
+          "price": 1206,
+          "unit": null,
+          "count": 73
+        },
+        "2023-Q1": {
+          "price": 1295,
+          "unit": null,
+          "count": 98
+        },
+        "2023-Q2": {
+          "price": 1325,
+          "unit": null,
+          "count": 102
+        },
+        "2023-Q3": {
+          "price": 1195,
+          "unit": null,
+          "count": 96
+        },
+        "2023-Q4": {
+          "price": 1493,
+          "unit": null,
+          "count": 114
+        },
+        "2024-Q1": {
+          "price": 1499,
+          "unit": null,
+          "count": 95
+        },
+        "2024-Q2": {
+          "price": 1251,
+          "unit": null,
+          "count": 106
+        },
+        "2024-Q3": {
+          "price": 1234,
+          "unit": null,
+          "count": 75
+        },
+        "2024-Q4": {
+          "price": 1236,
+          "unit": null,
+          "count": 132
+        },
+        "2025-Q1": {
+          "price": 1237,
+          "unit": null,
+          "count": 156
+        },
+        "2025-Q2": {
+          "price": 1156,
+          "unit": null,
+          "count": 139
+        },
+        "2025-Q3": {
+          "price": 1285,
+          "unit": null,
+          "count": 127
+        },
+        "2025-Q4": {
+          "price": 1363,
+          "unit": null,
+          "count": 147
+        },
+        "2026-Q1": {
+          "price": 1300,
+          "unit": null,
+          "count": 121
+        }
+      },
+      "1DK": {
+        "2021-Q1": {
+          "price": 1524,
+          "unit": null,
+          "count": 42
+        },
+        "2021-Q2": {
+          "price": 1474,
+          "unit": null,
+          "count": 71
+        },
+        "2021-Q3": {
+          "price": 1481,
+          "unit": null,
+          "count": 61
+        },
+        "2021-Q4": {
+          "price": 2015,
+          "unit": null,
+          "count": 72
+        },
+        "2022-Q1": {
+          "price": 1632,
+          "unit": null,
+          "count": 66
+        },
+        "2022-Q2": {
+          "price": 2087,
+          "unit": null,
+          "count": 65
+        },
+        "2022-Q3": {
+          "price": 1968,
+          "unit": null,
+          "count": 58
+        },
+        "2022-Q4": {
+          "price": 1757,
+          "unit": null,
+          "count": 64
+        },
+        "2023-Q1": {
+          "price": 1881,
+          "unit": null,
+          "count": 49
+        },
+        "2023-Q2": {
+          "price": 1695,
+          "unit": null,
+          "count": 55
+        },
+        "2023-Q3": {
+          "price": 1984,
+          "unit": null,
+          "count": 57
+        },
+        "2023-Q4": {
+          "price": 2135,
+          "unit": null,
+          "count": 63
+        },
+        "2024-Q1": {
+          "price": 2015,
+          "unit": null,
+          "count": 64
+        },
+        "2024-Q2": {
+          "price": 2056,
+          "unit": null,
+          "count": 55
+        },
+        "2024-Q3": {
+          "price": 1933,
+          "unit": null,
+          "count": 61
+        },
+        "2024-Q4": {
+          "price": 1842,
+          "unit": null,
+          "count": 62
+        },
+        "2025-Q1": {
+          "price": 1874,
+          "unit": null,
+          "count": 69
+        },
+        "2025-Q2": {
+          "price": 1728,
+          "unit": null,
+          "count": 59
+        },
+        "2025-Q3": {
+          "price": 2110,
+          "unit": null,
+          "count": 64
+        },
+        "2025-Q4": {
+          "price": 1979,
+          "unit": null,
+          "count": 77
+        },
+        "2026-Q1": {
+          "price": 1440,
+          "unit": null,
+          "count": 44
+        }
+      }
+    },
+    "大阪府": {
+      "3LDK": {
+        "2021-Q1": {
+          "price": 2671,
+          "unit": null,
+          "count": 1652
+        },
+        "2021-Q2": {
+          "price": 2697,
+          "unit": null,
+          "count": 1879
+        },
+        "2021-Q3": {
+          "price": 2698,
+          "unit": null,
+          "count": 1618
+        },
+        "2021-Q4": {
+          "price": 2762,
+          "unit": null,
+          "count": 1848
+        },
+        "2022-Q1": {
+          "price": 2820,
+          "unit": null,
+          "count": 1764
+        },
+        "2022-Q2": {
+          "price": 2878,
+          "unit": null,
+          "count": 1757
+        },
+        "2022-Q3": {
+          "price": 2872,
+          "unit": null,
+          "count": 1616
+        },
+        "2022-Q4": {
+          "price": 2953,
+          "unit": null,
+          "count": 1645
+        },
+        "2023-Q1": {
+          "price": 3037,
+          "unit": null,
+          "count": 1714
+        },
+        "2023-Q2": {
+          "price": 2941,
+          "unit": null,
+          "count": 1624
+        },
+        "2023-Q3": {
+          "price": 3096,
+          "unit": null,
+          "count": 1620
+        },
+        "2023-Q4": {
+          "price": 3161,
+          "unit": null,
+          "count": 1767
+        },
+        "2024-Q1": {
+          "price": 3262,
+          "unit": null,
+          "count": 1795
+        },
+        "2024-Q2": {
+          "price": 3209,
+          "unit": null,
+          "count": 1778
+        },
+        "2024-Q3": {
+          "price": 3378,
+          "unit": null,
+          "count": 1563
+        },
+        "2024-Q4": {
+          "price": 3367,
+          "unit": null,
+          "count": 1717
+        },
+        "2025-Q1": {
+          "price": 3456,
+          "unit": null,
+          "count": 1993
+        },
+        "2025-Q2": {
+          "price": 3500,
+          "unit": null,
+          "count": 1829
+        },
+        "2025-Q3": {
+          "price": 3628,
+          "unit": null,
+          "count": 1739
+        },
+        "2025-Q4": {
+          "price": 3614,
+          "unit": null,
+          "count": 1829
+        },
+        "2026-Q1": {
+          "price": 3607,
+          "unit": null,
+          "count": 1660
+        }
+      },
+      "4LDK以上": {
+        "2021-Q1": {
+          "price": 2784,
+          "unit": null,
+          "count": 348
+        },
+        "2021-Q2": {
+          "price": 2734,
+          "unit": null,
+          "count": 376
+        },
+        "2021-Q3": {
+          "price": 2843,
+          "unit": null,
+          "count": 341
+        },
+        "2021-Q4": {
+          "price": 2872,
+          "unit": null,
+          "count": 345
+        },
+        "2022-Q1": {
+          "price": 2868,
+          "unit": null,
+          "count": 381
+        },
+        "2022-Q2": {
+          "price": 3139,
+          "unit": null,
+          "count": 365
+        },
+        "2022-Q3": {
+          "price": 3190,
+          "unit": null,
+          "count": 325
+        },
+        "2022-Q4": {
+          "price": 3209,
+          "unit": null,
+          "count": 339
+        },
+        "2023-Q1": {
+          "price": 3011,
+          "unit": null,
+          "count": 333
+        },
+        "2023-Q2": {
+          "price": 3052,
+          "unit": null,
+          "count": 303
+        },
+        "2023-Q3": {
+          "price": 3166,
+          "unit": null,
+          "count": 300
+        },
+        "2023-Q4": {
+          "price": 3210,
+          "unit": null,
+          "count": 306
+        },
+        "2024-Q1": {
+          "price": 3301,
+          "unit": null,
+          "count": 337
+        },
+        "2024-Q2": {
+          "price": 3475,
+          "unit": null,
+          "count": 355
+        },
+        "2024-Q3": {
+          "price": 3221,
+          "unit": null,
+          "count": 321
+        },
+        "2024-Q4": {
+          "price": 3335,
+          "unit": null,
+          "count": 306
+        },
+        "2025-Q1": {
+          "price": 3493,
+          "unit": null,
+          "count": 361
+        },
+        "2025-Q2": {
+          "price": 3254,
+          "unit": null,
+          "count": 338
+        },
+        "2025-Q3": {
+          "price": 3191,
+          "unit": null,
+          "count": 316
+        },
+        "2025-Q4": {
+          "price": 3432,
+          "unit": null,
+          "count": 345
+        },
+        "2026-Q1": {
+          "price": 3483,
+          "unit": null,
+          "count": 310
+        }
+      },
+      "2LDK": {
+        "2021-Q1": {
+          "price": 3048,
+          "unit": null,
+          "count": 619
+        },
+        "2021-Q2": {
+          "price": 3157,
+          "unit": null,
+          "count": 648
+        },
+        "2021-Q3": {
+          "price": 3198,
+          "unit": null,
+          "count": 568
+        },
+        "2021-Q4": {
+          "price": 3229,
+          "unit": null,
+          "count": 690
+        },
+        "2022-Q1": {
+          "price": 3203,
+          "unit": null,
+          "count": 670
+        },
+        "2022-Q2": {
+          "price": 3285,
+          "unit": null,
+          "count": 701
+        },
+        "2022-Q3": {
+          "price": 3237,
+          "unit": null,
+          "count": 608
+        },
+        "2022-Q4": {
+          "price": 3360,
+          "unit": null,
+          "count": 617
+        },
+        "2023-Q1": {
+          "price": 3281,
+          "unit": null,
+          "count": 631
+        },
+        "2023-Q2": {
+          "price": 3365,
+          "unit": null,
+          "count": 636
+        },
+        "2023-Q3": {
+          "price": 3563,
+          "unit": null,
+          "count": 621
+        },
+        "2023-Q4": {
+          "price": 3843,
+          "unit": null,
+          "count": 674
+        },
+        "2024-Q1": {
+          "price": 3575,
+          "unit": null,
+          "count": 703
+        },
+        "2024-Q2": {
+          "price": 3764,
+          "unit": null,
+          "count": 715
+        },
+        "2024-Q3": {
+          "price": 4213,
+          "unit": null,
+          "count": 668
+        },
+        "2024-Q4": {
+          "price": 4246,
+          "unit": null,
+          "count": 759
+        },
+        "2025-Q1": {
+          "price": 4449,
+          "unit": null,
+          "count": 833
+        },
+        "2025-Q2": {
+          "price": 4301,
+          "unit": null,
+          "count": 778
+        },
+        "2025-Q3": {
+          "price": 4561,
+          "unit": null,
+          "count": 805
+        },
+        "2025-Q4": {
+          "price": 4495,
+          "unit": null,
+          "count": 772
+        },
+        "2026-Q1": {
+          "price": 4354,
+          "unit": null,
+          "count": 789
+        }
+      },
+      "1K": {
+        "2021-Q1": {
+          "price": 1380,
+          "unit": null,
+          "count": 304
+        },
+        "2021-Q2": {
+          "price": 1421,
+          "unit": null,
+          "count": 360
+        },
+        "2021-Q3": {
+          "price": 1469,
+          "unit": null,
+          "count": 415
+        },
+        "2021-Q4": {
+          "price": 1462,
+          "unit": null,
+          "count": 429
+        },
+        "2022-Q1": {
+          "price": 1455,
+          "unit": null,
+          "count": 402
+        },
+        "2022-Q2": {
+          "price": 1478,
+          "unit": null,
+          "count": 491
+        },
+        "2022-Q3": {
+          "price": 1493,
+          "unit": null,
+          "count": 477
+        },
+        "2022-Q4": {
+          "price": 1523,
+          "unit": null,
+          "count": 492
+        },
+        "2023-Q1": {
+          "price": 1525,
+          "unit": null,
+          "count": 494
+        },
+        "2023-Q2": {
+          "price": 1536,
+          "unit": null,
+          "count": 494
+        },
+        "2023-Q3": {
+          "price": 1552,
+          "unit": null,
+          "count": 551
+        },
+        "2023-Q4": {
+          "price": 1611,
+          "unit": null,
+          "count": 553
+        },
+        "2024-Q1": {
+          "price": 1635,
+          "unit": null,
+          "count": 534
+        },
+        "2024-Q2": {
+          "price": 1649,
+          "unit": null,
+          "count": 490
+        },
+        "2024-Q3": {
+          "price": 1673,
+          "unit": null,
+          "count": 479
+        },
+        "2024-Q4": {
+          "price": 1696,
+          "unit": null,
+          "count": 566
+        },
+        "2025-Q1": {
+          "price": 1713,
+          "unit": null,
+          "count": 613
+        },
+        "2025-Q2": {
+          "price": 1672,
+          "unit": null,
+          "count": 571
+        },
+        "2025-Q3": {
+          "price": 1737,
+          "unit": null,
+          "count": 606
+        },
+        "2025-Q4": {
+          "price": 1823,
+          "unit": null,
+          "count": 598
+        },
+        "2026-Q1": {
+          "price": 1690,
+          "unit": null,
+          "count": 377
+        }
+      },
+      "1LDK": {
+        "2021-Q1": {
+          "price": 2721,
+          "unit": null,
+          "count": 151
+        },
+        "2021-Q2": {
+          "price": 2726,
+          "unit": null,
+          "count": 192
+        },
+        "2021-Q3": {
+          "price": 2724,
+          "unit": null,
+          "count": 151
+        },
+        "2021-Q4": {
+          "price": 2752,
+          "unit": null,
+          "count": 199
+        },
+        "2022-Q1": {
+          "price": 3198,
+          "unit": null,
+          "count": 190
+        },
+        "2022-Q2": {
+          "price": 3089,
+          "unit": null,
+          "count": 201
+        },
+        "2022-Q3": {
+          "price": 2629,
+          "unit": null,
+          "count": 192
+        },
+        "2022-Q4": {
+          "price": 2937,
+          "unit": null,
+          "count": 224
+        },
+        "2023-Q1": {
+          "price": 3132,
+          "unit": null,
+          "count": 207
+        },
+        "2023-Q2": {
+          "price": 2842,
+          "unit": null,
+          "count": 179
+        },
+        "2023-Q3": {
+          "price": 2999,
+          "unit": null,
+          "count": 199
+        },
+        "2023-Q4": {
+          "price": 3426,
+          "unit": null,
+          "count": 246
+        },
+        "2024-Q1": {
+          "price": 3640,
+          "unit": null,
+          "count": 213
+        },
+        "2024-Q2": {
+          "price": 3433,
+          "unit": null,
+          "count": 229
+        },
+        "2024-Q3": {
+          "price": 3673,
+          "unit": null,
+          "count": 223
+        },
+        "2024-Q4": {
+          "price": 3386,
+          "unit": null,
+          "count": 216
+        },
+        "2025-Q1": {
+          "price": 3713,
+          "unit": null,
+          "count": 263
+        },
+        "2025-Q2": {
+          "price": 3737,
+          "unit": null,
+          "count": 265
+        },
+        "2025-Q3": {
+          "price": 3861,
+          "unit": null,
+          "count": 257
+        },
+        "2025-Q4": {
+          "price": 3814,
+          "unit": null,
+          "count": 258
+        },
+        "2026-Q1": {
+          "price": 4019,
+          "unit": null,
+          "count": 220
+        }
+      },
+      "1DK": {
+        "2021-Q1": {
+          "price": 1548,
+          "unit": null,
+          "count": 46
+        },
+        "2021-Q2": {
+          "price": 1880,
+          "unit": null,
+          "count": 49
+        },
+        "2021-Q3": {
+          "price": 1871,
+          "unit": null,
+          "count": 45
+        },
+        "2021-Q4": {
+          "price": 1713,
+          "unit": null,
+          "count": 64
+        },
+        "2022-Q1": {
+          "price": 1488,
+          "unit": null,
+          "count": 61
+        },
+        "2022-Q2": {
+          "price": 1715,
+          "unit": null,
+          "count": 63
+        },
+        "2022-Q3": {
+          "price": 1641,
+          "unit": null,
+          "count": 61
+        },
+        "2022-Q4": {
+          "price": 1714,
+          "unit": null,
+          "count": 63
+        },
+        "2023-Q1": {
+          "price": 1771,
+          "unit": null,
+          "count": 50
+        },
+        "2023-Q2": {
+          "price": 1794,
+          "unit": null,
+          "count": 64
+        },
+        "2023-Q3": {
+          "price": 2015,
+          "unit": null,
+          "count": 67
+        },
+        "2023-Q4": {
+          "price": 1910,
+          "unit": null,
+          "count": 67
+        },
+        "2024-Q1": {
+          "price": 2191,
+          "unit": null,
+          "count": 61
+        },
+        "2024-Q2": {
+          "price": 1937,
+          "unit": null,
+          "count": 77
+        },
+        "2024-Q3": {
+          "price": 1865,
+          "unit": null,
+          "count": 60
+        },
+        "2024-Q4": {
+          "price": 2071,
+          "unit": null,
+          "count": 57
+        },
+        "2025-Q1": {
+          "price": 1851,
+          "unit": null,
+          "count": 70
+        },
+        "2025-Q2": {
+          "price": 1950,
+          "unit": null,
+          "count": 61
+        },
+        "2025-Q3": {
+          "price": 1915,
+          "unit": null,
+          "count": 76
+        },
+        "2025-Q4": {
+          "price": 1934,
+          "unit": null,
+          "count": 73
+        },
+        "2026-Q1": {
+          "price": 2037,
+          "unit": null,
+          "count": 47
+        }
+      },
+      "2DK": {
+        "2021-Q1": {
+          "price": 1674,
+          "unit": null,
+          "count": 60
+        },
+        "2021-Q2": {
+          "price": 1532,
+          "unit": null,
+          "count": 65
+        },
+        "2021-Q3": {
+          "price": 1508,
+          "unit": null,
+          "count": 63
+        },
+        "2021-Q4": {
+          "price": 1664,
+          "unit": null,
+          "count": 77
+        },
+        "2022-Q1": {
+          "price": 1709,
+          "unit": null,
+          "count": 74
+        },
+        "2022-Q2": {
+          "price": 1404,
+          "unit": null,
+          "count": 75
+        },
+        "2022-Q3": {
+          "price": 1603,
+          "unit": null,
+          "count": 66
+        },
+        "2022-Q4": {
+          "price": 1637,
+          "unit": null,
+          "count": 57
+        },
+        "2023-Q1": {
+          "price": 1625,
+          "unit": null,
+          "count": 55
+        },
+        "2023-Q2": {
+          "price": 1467,
+          "unit": null,
+          "count": 48
+        },
+        "2023-Q3": {
+          "price": 2082,
+          "unit": null,
+          "count": 57
+        },
+        "2023-Q4": {
+          "price": 1255,
+          "unit": null,
+          "count": 55
+        },
+        "2024-Q1": {
+          "price": 1735,
+          "unit": null,
+          "count": 66
+        },
+        "2024-Q2": {
+          "price": 2037,
+          "unit": null,
+          "count": 73
+        },
+        "2024-Q3": {
+          "price": 1740,
+          "unit": null,
+          "count": 67
+        },
+        "2024-Q4": {
+          "price": 1581,
+          "unit": null,
+          "count": 66
+        },
+        "2025-Q1": {
+          "price": 1348,
+          "unit": null,
+          "count": 78
+        },
+        "2025-Q2": {
+          "price": 1565,
+          "unit": null,
+          "count": 91
+        },
+        "2025-Q3": {
+          "price": 2042,
+          "unit": null,
+          "count": 65
+        },
+        "2025-Q4": {
+          "price": 1592,
+          "unit": null,
+          "count": 64
+        },
+        "2026-Q1": {
+          "price": 1743,
+          "unit": null,
+          "count": 48
+        }
+      },
+      "3DK": {
+        "2021-Q1": {
+          "price": 1093,
+          "unit": null,
+          "count": 55
+        },
+        "2021-Q2": {
+          "price": 977,
+          "unit": null,
+          "count": 79
+        },
+        "2021-Q3": {
+          "price": 977,
+          "unit": null,
+          "count": 63
+        },
+        "2021-Q4": {
+          "price": 998,
+          "unit": null,
+          "count": 104
+        },
+        "2022-Q1": {
+          "price": 1057,
+          "unit": null,
+          "count": 61
+        },
+        "2022-Q2": {
+          "price": 1014,
+          "unit": null,
+          "count": 78
+        },
+        "2022-Q3": {
+          "price": 1078,
+          "unit": null,
+          "count": 66
+        },
+        "2022-Q4": {
+          "price": 1240,
+          "unit": null,
+          "count": 70
+        },
+        "2023-Q1": {
+          "price": 1117,
+          "unit": null,
+          "count": 80
+        },
+        "2023-Q2": {
+          "price": 1095,
+          "unit": null,
+          "count": 96
+        },
+        "2023-Q3": {
+          "price": 1037,
+          "unit": null,
+          "count": 74
+        },
+        "2023-Q4": {
+          "price": 948,
+          "unit": null,
+          "count": 73
+        },
+        "2024-Q1": {
+          "price": 1017,
+          "unit": null,
+          "count": 83
+        },
+        "2024-Q2": {
+          "price": 1142,
+          "unit": null,
+          "count": 63
+        },
+        "2024-Q3": {
+          "price": 1150,
+          "unit": null,
+          "count": 69
+        },
+        "2024-Q4": {
+          "price": 917,
+          "unit": null,
+          "count": 76
+        },
+        "2025-Q1": {
+          "price": 1043,
+          "unit": null,
+          "count": 93
+        },
+        "2025-Q2": {
+          "price": 1015,
+          "unit": null,
+          "count": 89
+        },
+        "2025-Q3": {
+          "price": 1061,
+          "unit": null,
+          "count": 65
+        },
+        "2025-Q4": {
+          "price": 932,
+          "unit": null,
+          "count": 82
+        },
+        "2026-Q1": {
+          "price": 1219,
+          "unit": null,
+          "count": 65
+        }
+      },
+      "2K": {
+        "2021-Q2": {
+          "price": 771,
+          "unit": null,
+          "count": 9
+        },
+        "2021-Q4": {
+          "price": 935,
+          "unit": null,
+          "count": 12
+        },
+        "2022-Q3": {
+          "price": 1085,
+          "unit": null,
+          "count": 8
+        },
+        "2023-Q2": {
+          "price": 978,
+          "unit": null,
+          "count": 8
+        },
+        "2023-Q4": {
+          "price": 1110,
+          "unit": null,
+          "count": 6
+        },
+        "2024-Q1": {
+          "price": 2567,
+          "unit": null,
+          "count": 6
+        },
+        "2024-Q2": {
+          "price": 1175,
+          "unit": null,
+          "count": 6
+        },
+        "2024-Q4": {
+          "price": 490,
+          "unit": null,
+          "count": 5
+        },
+        "2025-Q1": {
+          "price": 1233,
+          "unit": null,
+          "count": 6
+        },
+        "2025-Q2": {
+          "price": 1026,
+          "unit": null,
+          "count": 10
+        },
+        "2025-Q3": {
+          "price": 1029,
+          "unit": null,
+          "count": 13
+        },
+        "2025-Q4": {
+          "price": 629,
+          "unit": null,
+          "count": 7
+        },
+        "2026-Q1": {
+          "price": 869,
+          "unit": null,
+          "count": 7
+        }
+      }
+    },
+    "愛知県": {
+      "3LDK": {
+        "2021-Q1": {
+          "price": 2259,
+          "unit": null,
+          "count": 764
+        },
+        "2021-Q2": {
+          "price": 2314,
+          "unit": null,
+          "count": 893
+        },
+        "2021-Q3": {
+          "price": 2406,
+          "unit": null,
+          "count": 795
+        },
+        "2021-Q4": {
+          "price": 2454,
+          "unit": null,
+          "count": 841
+        },
+        "2022-Q1": {
+          "price": 2447,
+          "unit": null,
+          "count": 860
+        },
+        "2022-Q2": {
+          "price": 2360,
+          "unit": null,
+          "count": 876
+        },
+        "2022-Q3": {
+          "price": 2365,
+          "unit": null,
+          "count": 791
+        },
+        "2022-Q4": {
+          "price": 2459,
+          "unit": null,
+          "count": 842
+        },
+        "2023-Q1": {
+          "price": 2506,
+          "unit": null,
+          "count": 799
+        },
+        "2023-Q2": {
+          "price": 2440,
+          "unit": null,
+          "count": 713
+        },
+        "2023-Q3": {
+          "price": 2527,
+          "unit": null,
+          "count": 748
+        },
+        "2023-Q4": {
+          "price": 2436,
+          "unit": null,
+          "count": 738
+        },
+        "2024-Q1": {
+          "price": 2634,
+          "unit": null,
+          "count": 798
+        },
+        "2024-Q2": {
+          "price": 2616,
+          "unit": null,
+          "count": 772
+        },
+        "2024-Q3": {
+          "price": 2612,
+          "unit": null,
+          "count": 731
+        },
+        "2024-Q4": {
+          "price": 2504,
+          "unit": null,
+          "count": 739
+        },
+        "2025-Q1": {
+          "price": 2628,
+          "unit": null,
+          "count": 964
+        },
+        "2025-Q2": {
+          "price": 2625,
+          "unit": null,
+          "count": 832
+        },
+        "2025-Q3": {
+          "price": 2590,
+          "unit": null,
+          "count": 815
+        },
+        "2025-Q4": {
+          "price": 2662,
+          "unit": null,
+          "count": 926
+        },
+        "2026-Q1": {
+          "price": 2790,
+          "unit": null,
+          "count": 761
+        }
+      },
+      "2DK": {
+        "2021-Q1": {
+          "price": 941,
+          "unit": null,
+          "count": 15
+        },
+        "2021-Q2": {
+          "price": 1226,
+          "unit": null,
+          "count": 16
+        },
+        "2021-Q3": {
+          "price": 833,
+          "unit": null,
+          "count": 18
+        },
+        "2021-Q4": {
+          "price": 815,
+          "unit": null,
+          "count": 12
+        },
+        "2022-Q1": {
+          "price": 2006,
+          "unit": null,
+          "count": 15
+        },
+        "2022-Q2": {
+          "price": 1541,
+          "unit": null,
+          "count": 21
+        },
+        "2022-Q3": {
+          "price": 913,
+          "unit": null,
+          "count": 19
+        },
+        "2022-Q4": {
+          "price": 836,
+          "unit": null,
+          "count": 18
+        },
+        "2023-Q1": {
+          "price": 1134,
+          "unit": null,
+          "count": 20
+        },
+        "2023-Q2": {
+          "price": 1620,
+          "unit": null,
+          "count": 22
+        },
+        "2023-Q3": {
+          "price": 942,
+          "unit": null,
+          "count": 16
+        },
+        "2023-Q4": {
+          "price": 1104,
+          "unit": null,
+          "count": 16
+        },
+        "2024-Q1": {
+          "price": 2026,
+          "unit": null,
+          "count": 13
+        },
+        "2024-Q2": {
+          "price": 388,
+          "unit": null,
+          "count": 9
+        },
+        "2024-Q3": {
+          "price": 1114,
+          "unit": null,
+          "count": 11
+        },
+        "2024-Q4": {
+          "price": 1015,
+          "unit": null,
+          "count": 17
+        },
+        "2025-Q1": {
+          "price": 994,
+          "unit": null,
+          "count": 16
+        },
+        "2025-Q2": {
+          "price": 1098,
+          "unit": null,
+          "count": 20
+        },
+        "2025-Q3": {
+          "price": 1278,
+          "unit": null,
+          "count": 24
+        },
+        "2025-Q4": {
+          "price": 1219,
+          "unit": null,
+          "count": 26
+        },
+        "2026-Q1": {
+          "price": 1161,
+          "unit": null,
+          "count": 18
+        }
+      },
+      "1K": {
+        "2021-Q1": {
+          "price": 971,
+          "unit": null,
+          "count": 98
+        },
+        "2021-Q2": {
+          "price": 1121,
+          "unit": null,
+          "count": 122
+        },
+        "2021-Q3": {
+          "price": 955,
+          "unit": null,
+          "count": 99
+        },
+        "2021-Q4": {
+          "price": 979,
+          "unit": null,
+          "count": 107
+        },
+        "2022-Q1": {
+          "price": 1083,
+          "unit": null,
+          "count": 78
+        },
+        "2022-Q2": {
+          "price": 1160,
+          "unit": null,
+          "count": 128
+        },
+        "2022-Q3": {
+          "price": 1108,
+          "unit": null,
+          "count": 85
+        },
+        "2022-Q4": {
+          "price": 1198,
+          "unit": null,
+          "count": 85
+        },
+        "2023-Q1": {
+          "price": 1132,
+          "unit": null,
+          "count": 97
+        },
+        "2023-Q2": {
+          "price": 1214,
+          "unit": null,
+          "count": 91
+        },
+        "2023-Q3": {
+          "price": 1238,
+          "unit": null,
+          "count": 77
+        },
+        "2023-Q4": {
+          "price": 1382,
+          "unit": null,
+          "count": 112
+        },
+        "2024-Q1": {
+          "price": 1389,
+          "unit": null,
+          "count": 106
+        },
+        "2024-Q2": {
+          "price": 1391,
+          "unit": null,
+          "count": 103
+        },
+        "2024-Q3": {
+          "price": 1206,
+          "unit": null,
+          "count": 88
+        },
+        "2024-Q4": {
+          "price": 1412,
+          "unit": null,
+          "count": 133
+        },
+        "2025-Q1": {
+          "price": 1488,
+          "unit": null,
+          "count": 107
+        },
+        "2025-Q2": {
+          "price": 1253,
+          "unit": null,
+          "count": 99
+        },
+        "2025-Q3": {
+          "price": 1511,
+          "unit": null,
+          "count": 114
+        },
+        "2025-Q4": {
+          "price": 1666,
+          "unit": null,
+          "count": 115
+        },
+        "2026-Q1": {
+          "price": 1473,
+          "unit": null,
+          "count": 61
+        }
+      },
+      "1LDK": {
+        "2021-Q1": {
+          "price": 1782,
+          "unit": null,
+          "count": 52
+        },
+        "2021-Q2": {
+          "price": 2145,
+          "unit": null,
+          "count": 66
+        },
+        "2021-Q3": {
+          "price": 2085,
+          "unit": null,
+          "count": 45
+        },
+        "2021-Q4": {
+          "price": 2063,
+          "unit": null,
+          "count": 59
+        },
+        "2022-Q1": {
+          "price": 1865,
+          "unit": null,
+          "count": 50
+        },
+        "2022-Q2": {
+          "price": 2199,
+          "unit": null,
+          "count": 54
+        },
+        "2022-Q3": {
+          "price": 2221,
+          "unit": null,
+          "count": 50
+        },
+        "2022-Q4": {
+          "price": 2106,
+          "unit": null,
+          "count": 53
+        },
+        "2023-Q1": {
+          "price": 2118,
+          "unit": null,
+          "count": 59
+        },
+        "2023-Q2": {
+          "price": 2284,
+          "unit": null,
+          "count": 40
+        },
+        "2023-Q3": {
+          "price": 2010,
+          "unit": null,
+          "count": 48
+        },
+        "2023-Q4": {
+          "price": 2329,
+          "unit": null,
+          "count": 58
+        },
+        "2024-Q1": {
+          "price": 2975,
+          "unit": null,
+          "count": 68
+        },
+        "2024-Q2": {
+          "price": 2249,
+          "unit": null,
+          "count": 73
+        },
+        "2024-Q3": {
+          "price": 2330,
+          "unit": null,
+          "count": 66
+        },
+        "2024-Q4": {
+          "price": 2423,
+          "unit": null,
+          "count": 71
+        },
+        "2025-Q1": {
+          "price": 2628,
+          "unit": null,
+          "count": 79
+        },
+        "2025-Q2": {
+          "price": 2342,
+          "unit": null,
+          "count": 71
+        },
+        "2025-Q3": {
+          "price": 2719,
+          "unit": null,
+          "count": 89
+        },
+        "2025-Q4": {
+          "price": 2523,
+          "unit": null,
+          "count": 79
+        },
+        "2026-Q1": {
+          "price": 3014,
+          "unit": null,
+          "count": 71
+        }
+      },
+      "2LDK": {
+        "2021-Q1": {
+          "price": 2409,
+          "unit": null,
+          "count": 202
+        },
+        "2021-Q2": {
+          "price": 2238,
+          "unit": null,
+          "count": 210
+        },
+        "2021-Q3": {
+          "price": 2293,
+          "unit": null,
+          "count": 200
+        },
+        "2021-Q4": {
+          "price": 2296,
+          "unit": null,
+          "count": 270
+        },
+        "2022-Q1": {
+          "price": 2549,
+          "unit": null,
+          "count": 221
+        },
+        "2022-Q2": {
+          "price": 2290,
+          "unit": null,
+          "count": 214
+        },
+        "2022-Q3": {
+          "price": 2393,
+          "unit": null,
+          "count": 237
+        },
+        "2022-Q4": {
+          "price": 2614,
+          "unit": null,
+          "count": 211
+        },
+        "2023-Q1": {
+          "price": 2544,
+          "unit": null,
+          "count": 198
+        },
+        "2023-Q2": {
+          "price": 2432,
+          "unit": null,
+          "count": 230
+        },
+        "2023-Q3": {
+          "price": 2683,
+          "unit": null,
+          "count": 215
+        },
+        "2023-Q4": {
+          "price": 2474,
+          "unit": null,
+          "count": 221
+        },
+        "2024-Q1": {
+          "price": 2754,
+          "unit": null,
+          "count": 214
+        },
+        "2024-Q2": {
+          "price": 2488,
+          "unit": null,
+          "count": 256
+        },
+        "2024-Q3": {
+          "price": 2889,
+          "unit": null,
+          "count": 229
+        },
+        "2024-Q4": {
+          "price": 2802,
+          "unit": null,
+          "count": 267
+        },
+        "2025-Q1": {
+          "price": 2820,
+          "unit": null,
+          "count": 231
+        },
+        "2025-Q2": {
+          "price": 2647,
+          "unit": null,
+          "count": 288
+        },
+        "2025-Q3": {
+          "price": 2864,
+          "unit": null,
+          "count": 255
+        },
+        "2025-Q4": {
+          "price": 3039,
+          "unit": null,
+          "count": 294
+        },
+        "2026-Q1": {
+          "price": 3265,
+          "unit": null,
+          "count": 260
+        }
+      },
+      "4LDK以上": {
+        "2021-Q1": {
+          "price": 2238,
+          "unit": null,
+          "count": 322
+        },
+        "2021-Q2": {
+          "price": 2313,
+          "unit": null,
+          "count": 386
+        },
+        "2021-Q3": {
+          "price": 2407,
+          "unit": null,
+          "count": 385
+        },
+        "2021-Q4": {
+          "price": 2323,
+          "unit": null,
+          "count": 353
+        },
+        "2022-Q1": {
+          "price": 2404,
+          "unit": null,
+          "count": 408
+        },
+        "2022-Q2": {
+          "price": 2401,
+          "unit": null,
+          "count": 341
+        },
+        "2022-Q3": {
+          "price": 2560,
+          "unit": null,
+          "count": 316
+        },
+        "2022-Q4": {
+          "price": 2308,
+          "unit": null,
+          "count": 322
+        },
+        "2023-Q1": {
+          "price": 2403,
+          "unit": null,
+          "count": 349
+        },
+        "2023-Q2": {
+          "price": 2538,
+          "unit": null,
+          "count": 296
+        },
+        "2023-Q3": {
+          "price": 2547,
+          "unit": null,
+          "count": 295
+        },
+        "2023-Q4": {
+          "price": 2543,
+          "unit": null,
+          "count": 280
+        },
+        "2024-Q1": {
+          "price": 2520,
+          "unit": null,
+          "count": 293
+        },
+        "2024-Q2": {
+          "price": 2481,
+          "unit": null,
+          "count": 330
+        },
+        "2024-Q3": {
+          "price": 2298,
+          "unit": null,
+          "count": 311
+        },
+        "2024-Q4": {
+          "price": 2470,
+          "unit": null,
+          "count": 308
+        },
+        "2025-Q1": {
+          "price": 2387,
+          "unit": null,
+          "count": 396
+        },
+        "2025-Q2": {
+          "price": 2334,
+          "unit": null,
+          "count": 340
+        },
+        "2025-Q3": {
+          "price": 2322,
+          "unit": null,
+          "count": 370
+        },
+        "2025-Q4": {
+          "price": 2450,
+          "unit": null,
+          "count": 349
+        },
+        "2026-Q1": {
+          "price": 2386,
+          "unit": null,
+          "count": 336
+        }
+      },
+      "1DK": {
+        "2021-Q1": {
+          "price": 2043,
+          "unit": null,
+          "count": 7
+        },
+        "2021-Q2": {
+          "price": 1105,
+          "unit": null,
+          "count": 16
+        },
+        "2021-Q3": {
+          "price": 1400,
+          "unit": null,
+          "count": 10
+        },
+        "2021-Q4": {
+          "price": 1223,
+          "unit": null,
+          "count": 21
+        },
+        "2022-Q1": {
+          "price": 979,
+          "unit": null,
+          "count": 15
+        },
+        "2022-Q2": {
+          "price": 814,
+          "unit": null,
+          "count": 13
+        },
+        "2022-Q3": {
+          "price": 1286,
+          "unit": null,
+          "count": 14
+        },
+        "2022-Q4": {
+          "price": 1137,
+          "unit": null,
+          "count": 10
+        },
+        "2023-Q1": {
+          "price": 994,
+          "unit": null,
+          "count": 11
+        },
+        "2023-Q2": {
+          "price": 1316,
+          "unit": null,
+          "count": 9
+        },
+        "2023-Q3": {
+          "price": 1755,
+          "unit": null,
+          "count": 13
+        },
+        "2023-Q4": {
+          "price": 1239,
+          "unit": null,
+          "count": 16
+        },
+        "2024-Q1": {
+          "price": 908,
+          "unit": null,
+          "count": 15
+        },
+        "2024-Q2": {
+          "price": 1221,
+          "unit": null,
+          "count": 14
+        },
+        "2024-Q3": {
+          "price": 2089,
+          "unit": null,
+          "count": 15
+        },
+        "2024-Q4": {
+          "price": 1414,
+          "unit": null,
+          "count": 17
+        },
+        "2025-Q1": {
+          "price": 1578,
+          "unit": null,
+          "count": 12
+        },
+        "2025-Q2": {
+          "price": 1794,
+          "unit": null,
+          "count": 14
+        },
+        "2025-Q3": {
+          "price": 1600,
+          "unit": null,
+          "count": 25
+        },
+        "2025-Q4": {
+          "price": 1893,
+          "unit": null,
+          "count": 18
+        },
+        "2026-Q1": {
+          "price": 1758,
+          "unit": null,
+          "count": 16
+        }
+      },
+      "3DK": {
+        "2021-Q1": {
+          "price": 631,
+          "unit": null,
+          "count": 49
+        },
+        "2021-Q2": {
+          "price": 818,
+          "unit": null,
+          "count": 40
+        },
+        "2021-Q3": {
+          "price": 638,
+          "unit": null,
+          "count": 40
+        },
+        "2021-Q4": {
+          "price": 561,
+          "unit": null,
+          "count": 34
+        },
+        "2022-Q1": {
+          "price": 732,
+          "unit": null,
+          "count": 45
+        },
+        "2022-Q2": {
+          "price": 585,
+          "unit": null,
+          "count": 27
+        },
+        "2022-Q3": {
+          "price": 596,
+          "unit": null,
+          "count": 32
+        },
+        "2022-Q4": {
+          "price": 567,
+          "unit": null,
+          "count": 22
+        },
+        "2023-Q1": {
+          "price": 590,
+          "unit": null,
+          "count": 40
+        },
+        "2023-Q2": {
+          "price": 542,
+          "unit": null,
+          "count": 30
+        },
+        "2023-Q3": {
+          "price": 517,
+          "unit": null,
+          "count": 38
+        },
+        "2023-Q4": {
+          "price": 494,
+          "unit": null,
+          "count": 24
+        },
+        "2024-Q1": {
+          "price": 562,
+          "unit": null,
+          "count": 34
+        },
+        "2024-Q2": {
+          "price": 585,
+          "unit": null,
+          "count": 44
+        },
+        "2024-Q3": {
+          "price": 537,
+          "unit": null,
+          "count": 30
+        },
+        "2024-Q4": {
+          "price": 526,
+          "unit": null,
+          "count": 35
+        },
+        "2025-Q1": {
+          "price": 662,
+          "unit": null,
+          "count": 31
+        },
+        "2025-Q2": {
+          "price": 551,
+          "unit": null,
+          "count": 32
+        },
+        "2025-Q3": {
+          "price": 541,
+          "unit": null,
+          "count": 34
+        },
+        "2025-Q4": {
+          "price": 506,
+          "unit": null,
+          "count": 39
+        },
+        "2026-Q1": {
+          "price": 414,
+          "unit": null,
+          "count": 31
+        }
+      }
+    },
+    "福岡県": {
+      "4LDK以上": {
+        "2021-Q1": {
+          "price": 2593,
+          "unit": null,
+          "count": 282
+        },
+        "2021-Q2": {
+          "price": 2543,
+          "unit": null,
+          "count": 320
+        },
+        "2021-Q3": {
+          "price": 2537,
+          "unit": null,
+          "count": 243
+        },
+        "2021-Q4": {
+          "price": 2588,
+          "unit": null,
+          "count": 275
+        },
+        "2022-Q1": {
+          "price": 2556,
+          "unit": null,
+          "count": 287
+        },
+        "2022-Q2": {
+          "price": 2531,
+          "unit": null,
+          "count": 259
+        },
+        "2022-Q3": {
+          "price": 2626,
+          "unit": null,
+          "count": 256
+        },
+        "2022-Q4": {
+          "price": 2793,
+          "unit": null,
+          "count": 231
+        },
+        "2023-Q1": {
+          "price": 2682,
+          "unit": null,
+          "count": 227
+        },
+        "2023-Q2": {
+          "price": 2698,
+          "unit": null,
+          "count": 235
+        },
+        "2023-Q3": {
+          "price": 2831,
+          "unit": null,
+          "count": 230
+        },
+        "2023-Q4": {
+          "price": 2512,
+          "unit": null,
+          "count": 245
+        },
+        "2024-Q1": {
+          "price": 2961,
+          "unit": null,
+          "count": 255
+        },
+        "2024-Q2": {
+          "price": 2871,
+          "unit": null,
+          "count": 256
+        },
+        "2024-Q3": {
+          "price": 3110,
+          "unit": null,
+          "count": 244
+        },
+        "2024-Q4": {
+          "price": 2996,
+          "unit": null,
+          "count": 256
+        },
+        "2025-Q1": {
+          "price": 2818,
+          "unit": null,
+          "count": 248
+        },
+        "2025-Q2": {
+          "price": 2981,
+          "unit": null,
+          "count": 246
+        },
+        "2025-Q3": {
+          "price": 3140,
+          "unit": null,
+          "count": 247
+        },
+        "2025-Q4": {
+          "price": 2790,
+          "unit": null,
+          "count": 277
+        },
+        "2026-Q1": {
+          "price": 3138,
+          "unit": null,
+          "count": 208
+        }
+      },
+      "2LDK": {
+        "2021-Q1": {
+          "price": 2040,
+          "unit": null,
+          "count": 175
+        },
+        "2021-Q2": {
+          "price": 2134,
+          "unit": null,
+          "count": 175
+        },
+        "2021-Q3": {
+          "price": 2231,
+          "unit": null,
+          "count": 156
+        },
+        "2021-Q4": {
+          "price": 2223,
+          "unit": null,
+          "count": 169
+        },
+        "2022-Q1": {
+          "price": 2350,
+          "unit": null,
+          "count": 170
+        },
+        "2022-Q2": {
+          "price": 2475,
+          "unit": null,
+          "count": 199
+        },
+        "2022-Q3": {
+          "price": 2514,
+          "unit": null,
+          "count": 163
+        },
+        "2022-Q4": {
+          "price": 2368,
+          "unit": null,
+          "count": 187
+        },
+        "2023-Q1": {
+          "price": 2610,
+          "unit": null,
+          "count": 161
+        },
+        "2023-Q2": {
+          "price": 2244,
+          "unit": null,
+          "count": 178
+        },
+        "2023-Q3": {
+          "price": 2773,
+          "unit": null,
+          "count": 143
+        },
+        "2023-Q4": {
+          "price": 2646,
+          "unit": null,
+          "count": 202
+        },
+        "2024-Q1": {
+          "price": 2879,
+          "unit": null,
+          "count": 199
+        },
+        "2024-Q2": {
+          "price": 2758,
+          "unit": null,
+          "count": 219
+        },
+        "2024-Q3": {
+          "price": 2996,
+          "unit": null,
+          "count": 167
+        },
+        "2024-Q4": {
+          "price": 2927,
+          "unit": null,
+          "count": 190
+        },
+        "2025-Q1": {
+          "price": 3003,
+          "unit": null,
+          "count": 233
+        },
+        "2025-Q2": {
+          "price": 3060,
+          "unit": null,
+          "count": 205
+        },
+        "2025-Q3": {
+          "price": 2943,
+          "unit": null,
+          "count": 226
+        },
+        "2025-Q4": {
+          "price": 3178,
+          "unit": null,
+          "count": 220
+        },
+        "2026-Q1": {
+          "price": 3128,
+          "unit": null,
+          "count": 178
+        }
+      },
+      "3LDK": {
+        "2021-Q1": {
+          "price": 2295,
+          "unit": null,
+          "count": 518
+        },
+        "2021-Q2": {
+          "price": 2311,
+          "unit": null,
+          "count": 663
+        },
+        "2021-Q3": {
+          "price": 2318,
+          "unit": null,
+          "count": 514
+        },
+        "2021-Q4": {
+          "price": 2451,
+          "unit": null,
+          "count": 526
+        },
+        "2022-Q1": {
+          "price": 2656,
+          "unit": null,
+          "count": 587
+        },
+        "2022-Q2": {
+          "price": 2457,
+          "unit": null,
+          "count": 545
+        },
+        "2022-Q3": {
+          "price": 2447,
+          "unit": null,
+          "count": 488
+        },
+        "2022-Q4": {
+          "price": 2488,
+          "unit": null,
+          "count": 499
+        },
+        "2023-Q1": {
+          "price": 2554,
+          "unit": null,
+          "count": 504
+        },
+        "2023-Q2": {
+          "price": 2472,
+          "unit": null,
+          "count": 494
+        },
+        "2023-Q3": {
+          "price": 2606,
+          "unit": null,
+          "count": 521
+        },
+        "2023-Q4": {
+          "price": 2910,
+          "unit": null,
+          "count": 536
+        },
+        "2024-Q1": {
+          "price": 2968,
+          "unit": null,
+          "count": 607
+        },
+        "2024-Q2": {
+          "price": 2845,
+          "unit": null,
+          "count": 615
+        },
+        "2024-Q3": {
+          "price": 2827,
+          "unit": null,
+          "count": 567
+        },
+        "2024-Q4": {
+          "price": 2729,
+          "unit": null,
+          "count": 594
+        },
+        "2025-Q1": {
+          "price": 2843,
+          "unit": null,
+          "count": 587
+        },
+        "2025-Q2": {
+          "price": 2938,
+          "unit": null,
+          "count": 616
+        },
+        "2025-Q3": {
+          "price": 3155,
+          "unit": null,
+          "count": 567
+        },
+        "2025-Q4": {
+          "price": 3402,
+          "unit": null,
+          "count": 638
+        },
+        "2026-Q1": {
+          "price": 3292,
+          "unit": null,
+          "count": 540
+        }
+      },
+      "1K": {
+        "2021-Q1": {
+          "price": 752,
+          "unit": null,
+          "count": 204
+        },
+        "2021-Q2": {
+          "price": 798,
+          "unit": null,
+          "count": 230
+        },
+        "2021-Q3": {
+          "price": 709,
+          "unit": null,
+          "count": 209
+        },
+        "2021-Q4": {
+          "price": 876,
+          "unit": null,
+          "count": 251
+        },
+        "2022-Q1": {
+          "price": 881,
+          "unit": null,
+          "count": 247
+        },
+        "2022-Q2": {
+          "price": 799,
+          "unit": null,
+          "count": 233
+        },
+        "2022-Q3": {
+          "price": 897,
+          "unit": null,
+          "count": 272
+        },
+        "2022-Q4": {
+          "price": 966,
+          "unit": null,
+          "count": 269
+        },
+        "2023-Q1": {
+          "price": 912,
+          "unit": null,
+          "count": 249
+        },
+        "2023-Q2": {
+          "price": 884,
+          "unit": null,
+          "count": 252
+        },
+        "2023-Q3": {
+          "price": 1028,
+          "unit": null,
+          "count": 249
+        },
+        "2023-Q4": {
+          "price": 944,
+          "unit": null,
+          "count": 270
+        },
+        "2024-Q1": {
+          "price": 979,
+          "unit": null,
+          "count": 255
+        },
+        "2024-Q2": {
+          "price": 962,
+          "unit": null,
+          "count": 236
+        },
+        "2024-Q3": {
+          "price": 1009,
+          "unit": null,
+          "count": 231
+        },
+        "2024-Q4": {
+          "price": 971,
+          "unit": null,
+          "count": 228
+        },
+        "2025-Q1": {
+          "price": 1056,
+          "unit": null,
+          "count": 196
+        },
+        "2025-Q2": {
+          "price": 1025,
+          "unit": null,
+          "count": 204
+        },
+        "2025-Q3": {
+          "price": 997,
+          "unit": null,
+          "count": 178
+        },
+        "2025-Q4": {
+          "price": 1044,
+          "unit": null,
+          "count": 222
+        },
+        "2026-Q1": {
+          "price": 1051,
+          "unit": null,
+          "count": 107
+        }
+      },
+      "2DK": {
+        "2021-Q1": {
+          "price": 899,
+          "unit": null,
+          "count": 30
+        },
+        "2021-Q2": {
+          "price": 1278,
+          "unit": null,
+          "count": 24
+        },
+        "2021-Q3": {
+          "price": 936,
+          "unit": null,
+          "count": 32
+        },
+        "2021-Q4": {
+          "price": 1284,
+          "unit": null,
+          "count": 33
+        },
+        "2022-Q1": {
+          "price": 1046,
+          "unit": null,
+          "count": 19
+        },
+        "2022-Q2": {
+          "price": 1103,
+          "unit": null,
+          "count": 23
+        },
+        "2022-Q3": {
+          "price": 1027,
+          "unit": null,
+          "count": 25
+        },
+        "2022-Q4": {
+          "price": 1370,
+          "unit": null,
+          "count": 26
+        },
+        "2023-Q1": {
+          "price": 1474,
+          "unit": null,
+          "count": 18
+        },
+        "2023-Q2": {
+          "price": 1298,
+          "unit": null,
+          "count": 23
+        },
+        "2023-Q3": {
+          "price": 1346,
+          "unit": null,
+          "count": 24
+        },
+        "2023-Q4": {
+          "price": 928,
+          "unit": null,
+          "count": 26
+        },
+        "2024-Q1": {
+          "price": 1395,
+          "unit": null,
+          "count": 27
+        },
+        "2024-Q2": {
+          "price": 1302,
+          "unit": null,
+          "count": 20
+        },
+        "2024-Q3": {
+          "price": 953,
+          "unit": null,
+          "count": 25
+        },
+        "2024-Q4": {
+          "price": 1134,
+          "unit": null,
+          "count": 30
+        },
+        "2025-Q1": {
+          "price": 1591,
+          "unit": null,
+          "count": 17
+        },
+        "2025-Q2": {
+          "price": 1580,
+          "unit": null,
+          "count": 28
+        },
+        "2025-Q3": {
+          "price": 1210,
+          "unit": null,
+          "count": 31
+        },
+        "2025-Q4": {
+          "price": 1158,
+          "unit": null,
+          "count": 25
+        },
+        "2026-Q1": {
+          "price": 994,
+          "unit": null,
+          "count": 15
+        }
+      },
+      "1LDK": {
+        "2021-Q1": {
+          "price": 1554,
+          "unit": null,
+          "count": 52
+        },
+        "2021-Q2": {
+          "price": 1600,
+          "unit": null,
+          "count": 82
+        },
+        "2021-Q3": {
+          "price": 1608,
+          "unit": null,
+          "count": 81
+        },
+        "2021-Q4": {
+          "price": 1744,
+          "unit": null,
+          "count": 72
+        },
+        "2022-Q1": {
+          "price": 1852,
+          "unit": null,
+          "count": 102
+        },
+        "2022-Q2": {
+          "price": 1996,
+          "unit": null,
+          "count": 86
+        },
+        "2022-Q3": {
+          "price": 1762,
+          "unit": null,
+          "count": 68
+        },
+        "2022-Q4": {
+          "price": 1846,
+          "unit": null,
+          "count": 92
+        },
+        "2023-Q1": {
+          "price": 1764,
+          "unit": null,
+          "count": 83
+        },
+        "2023-Q2": {
+          "price": 2135,
+          "unit": null,
+          "count": 98
+        },
+        "2023-Q3": {
+          "price": 1881,
+          "unit": null,
+          "count": 100
+        },
+        "2023-Q4": {
+          "price": 2111,
+          "unit": null,
+          "count": 115
+        },
+        "2024-Q1": {
+          "price": 2132,
+          "unit": null,
+          "count": 100
+        },
+        "2024-Q2": {
+          "price": 2081,
+          "unit": null,
+          "count": 105
+        },
+        "2024-Q3": {
+          "price": 1889,
+          "unit": null,
+          "count": 121
+        },
+        "2024-Q4": {
+          "price": 2052,
+          "unit": null,
+          "count": 135
+        },
+        "2025-Q1": {
+          "price": 2061,
+          "unit": null,
+          "count": 129
+        },
+        "2025-Q2": {
+          "price": 2266,
+          "unit": null,
+          "count": 114
+        },
+        "2025-Q3": {
+          "price": 2436,
+          "unit": null,
+          "count": 126
+        },
+        "2025-Q4": {
+          "price": 2493,
+          "unit": null,
+          "count": 144
+        },
+        "2026-Q1": {
+          "price": 2736,
+          "unit": null,
+          "count": 73
+        }
+      },
+      "1DK": {
+        "2021-Q1": {
+          "price": 917,
+          "unit": null,
+          "count": 47
+        },
+        "2021-Q2": {
+          "price": 1134,
+          "unit": null,
+          "count": 29
+        },
+        "2021-Q3": {
+          "price": 1004,
+          "unit": null,
+          "count": 33
+        },
+        "2021-Q4": {
+          "price": 994,
+          "unit": null,
+          "count": 45
+        },
+        "2022-Q1": {
+          "price": 1118,
+          "unit": null,
+          "count": 29
+        },
+        "2022-Q2": {
+          "price": 1149,
+          "unit": null,
+          "count": 35
+        },
+        "2022-Q3": {
+          "price": 1205,
+          "unit": null,
+          "count": 33
+        },
+        "2022-Q4": {
+          "price": 1142,
+          "unit": null,
+          "count": 25
+        },
+        "2023-Q1": {
+          "price": 1276,
+          "unit": null,
+          "count": 32
+        },
+        "2023-Q2": {
+          "price": 1207,
+          "unit": null,
+          "count": 38
+        },
+        "2023-Q3": {
+          "price": 1407,
+          "unit": null,
+          "count": 46
+        },
+        "2023-Q4": {
+          "price": 1450,
+          "unit": null,
+          "count": 27
+        },
+        "2024-Q1": {
+          "price": 1407,
+          "unit": null,
+          "count": 26
+        },
+        "2024-Q2": {
+          "price": 958,
+          "unit": null,
+          "count": 36
+        },
+        "2024-Q3": {
+          "price": 1178,
+          "unit": null,
+          "count": 33
+        },
+        "2024-Q4": {
+          "price": 1343,
+          "unit": null,
+          "count": 19
+        },
+        "2025-Q1": {
+          "price": 1444,
+          "unit": null,
+          "count": 25
+        },
+        "2025-Q2": {
+          "price": 1559,
+          "unit": null,
+          "count": 41
+        },
+        "2025-Q3": {
+          "price": 1097,
+          "unit": null,
+          "count": 21
+        },
+        "2025-Q4": {
+          "price": 1456,
+          "unit": null,
+          "count": 40
+        },
+        "2026-Q1": {
+          "price": 1341,
+          "unit": null,
+          "count": 17
+        }
+      },
+      "3DK": {
+        "2021-Q1": {
+          "price": 864,
+          "unit": null,
+          "count": 20
+        },
+        "2021-Q2": {
+          "price": 741,
+          "unit": null,
+          "count": 30
+        },
+        "2021-Q3": {
+          "price": 722,
+          "unit": null,
+          "count": 17
+        },
+        "2021-Q4": {
+          "price": 797,
+          "unit": null,
+          "count": 26
+        },
+        "2022-Q1": {
+          "price": 814,
+          "unit": null,
+          "count": 32
+        },
+        "2022-Q2": {
+          "price": 988,
+          "unit": null,
+          "count": 25
+        },
+        "2022-Q3": {
+          "price": 964,
+          "unit": null,
+          "count": 42
+        },
+        "2022-Q4": {
+          "price": 769,
+          "unit": null,
+          "count": 34
+        },
+        "2023-Q1": {
+          "price": 701,
+          "unit": null,
+          "count": 27
+        },
+        "2023-Q2": {
+          "price": 846,
+          "unit": null,
+          "count": 24
+        },
+        "2023-Q3": {
+          "price": 813,
+          "unit": null,
+          "count": 34
+        },
+        "2023-Q4": {
+          "price": 746,
+          "unit": null,
+          "count": 29
+        },
+        "2024-Q1": {
+          "price": 853,
+          "unit": null,
+          "count": 31
+        },
+        "2024-Q2": {
+          "price": 958,
+          "unit": null,
+          "count": 32
+        },
+        "2024-Q3": {
+          "price": 993,
+          "unit": null,
+          "count": 27
+        },
+        "2024-Q4": {
+          "price": 1145,
+          "unit": null,
+          "count": 36
+        },
+        "2025-Q1": {
+          "price": 988,
+          "unit": null,
+          "count": 26
+        },
+        "2025-Q2": {
+          "price": 1150,
+          "unit": null,
+          "count": 22
+        },
+        "2025-Q3": {
+          "price": 1122,
+          "unit": null,
+          "count": 35
+        },
+        "2025-Q4": {
+          "price": 900,
+          "unit": null,
+          "count": 27
+        },
+        "2026-Q1": {
+          "price": 915,
+          "unit": null,
+          "count": 23
+        }
+      },
+      "2K": {
+        "2021-Q1": {
+          "price": 1550,
+          "unit": null,
+          "count": 5
+        },
+        "2021-Q2": {
+          "price": 1503,
+          "unit": null,
+          "count": 10
+        },
+        "2021-Q3": {
+          "price": 1312,
+          "unit": null,
+          "count": 8
+        },
+        "2021-Q4": {
+          "price": 1403,
+          "unit": null,
+          "count": 6
+        },
+        "2022-Q1": {
+          "price": 1411,
+          "unit": null,
+          "count": 16
+        },
+        "2022-Q2": {
+          "price": 1324,
+          "unit": null,
+          "count": 9
+        },
+        "2022-Q3": {
+          "price": 1229,
+          "unit": null,
+          "count": 8
+        },
+        "2022-Q4": {
+          "price": 1376,
+          "unit": null,
+          "count": 5
+        },
+        "2023-Q1": {
+          "price": 1070,
+          "unit": null,
+          "count": 8
+        },
+        "2023-Q2": {
+          "price": 1317,
+          "unit": null,
+          "count": 11
+        },
+        "2023-Q4": {
+          "price": 1534,
+          "unit": null,
+          "count": 5
+        },
+        "2024-Q1": {
+          "price": 1290,
+          "unit": null,
+          "count": 9
+        },
+        "2024-Q2": {
+          "price": 1326,
+          "unit": null,
+          "count": 10
+        },
+        "2024-Q3": {
+          "price": 1412,
+          "unit": null,
+          "count": 6
+        },
+        "2024-Q4": {
+          "price": 1216,
+          "unit": null,
+          "count": 8
+        },
+        "2025-Q1": {
+          "price": 1520,
+          "unit": null,
+          "count": 5
+        },
+        "2025-Q2": {
+          "price": 1262,
+          "unit": null,
+          "count": 6
+        },
+        "2025-Q3": {
+          "price": 1700,
+          "unit": null,
+          "count": 9
+        },
+        "2025-Q4": {
+          "price": 1503,
+          "unit": null,
+          "count": 9
+        },
+        "2026-Q1": {
+          "price": 1477,
+          "unit": null,
+          "count": 7
+        }
+      }
+    }
+  }
+}
